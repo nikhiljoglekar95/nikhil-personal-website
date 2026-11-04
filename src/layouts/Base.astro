@@ -35,14 +35,14 @@ const ogImage = new URL(image, site.url);
     <nav id="site-nav" class="nav-links" aria-label="Main navigation">
       <a href="/" class:list={[{'is-active': active === 'home'}]}>Home</a>
       <a href="/about" class:list={[{'is-active': active === 'about'}]}>About</a>
-      <a href="/insights" class:list={[{'is-active': active === 'insights'}]}>Insights</a>
-      <a href="/resources" class:list={[{'is-active': active === 'resources'}]}>Resources</a>
-      <a href="/contact" class:list={[{'is-active': active === 'contact'}, 'nav-contact']}>Let's connect <span aria-hidden="true">↗</span></a>
+      <a href="/insights" class:list={[{'is-active': active === 'insights'}]}>Writing</a>
+      <a href="/now" class:list={[{'is-active': active === 'now'}]}>Now</a>
+      <a href="/contact" class:list={[{'is-active': active === 'contact'}, 'nav-contact']}>Connect on LinkedIn <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
 <main id="main"><slot /></main>
-<footer class="footer"><div class="container footer-top"><div><a class="footer-brand" href="/">Nikhil Joglekar<span>.</span></a><p>Thoughtful perspectives on privacy, AI governance<br/>and the changing rules of digital trust.</p></div><div class="footer-links"><a href="/about">About</a><a href="/insights">Insights</a><a href="/resources">Resources</a><a href="/contact">Contact</a></div></div><div class="container footer-bottom"><span>© {new Date().getFullYear()} Nikhil Joglekar. All rights reserved.</span><span>Personal perspectives. Not legal advice.</span></div></footer>
+<footer class="footer"><div class="container footer-top"><div><a class="footer-brand" href="/">Nikhil Joglekar<span>.</span></a><p>Independent notes on privacy, responsible AI<br/>and the changing relationship between law and technology.</p></div><div class="footer-links"><a href="/about">About</a><a href="/insights">Writing</a><a href="/now">Now</a><a href="/resources">Resources</a><a href="/contact">Connect</a></div></div><div class="container footer-bottom"><span>© {new Date().getFullYear()} Nikhil Joglekar. All rights reserved.</span><span>Personal views only · Not legal advice · Not professional solicitation.</span></div></footer>
 <script is:inline>
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('#site-nav');
