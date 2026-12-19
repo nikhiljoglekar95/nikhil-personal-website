@@ -1,9 +1,44 @@
 ---
-import Base from '../layouts/Base.astro';
+const pageTitle = 'About | Nikhil Joglekar';
+const description = 'A little about Nikhil Joglekar, a Pune-based lawyer writing independently about privacy, technology, law and the digital world.';
 ---
-<Base title="About" active="about" description="The person behind the writing: Nikhil Joglekar, privacy and data protection professional.">
-<section class="page-head container"><span class="kicker">THE PERSON / BEHIND THE PERSPECTIVE</span><h1>Work that grounds me.<br/>Ideas that <em>move me.</em></h1><p>I’m Nikhil. I work in privacy and data protection, and I’m interested in what happens when legal principles meet the messy, fascinating reality of technology.</p></section><div class="container page-rule"></div>
-<section class="container about-body two-column"><div class="aside-label"><span class="kicker">01 / THE SHORT VERSION</span><div class="mini-art" aria-hidden="true"><span>NJ.</span></div></div><div class="rich-copy"><h2>Some context.</h2><p>My professional work involves helping organizations understand and operationalize data protection requirements. Across international privacy matters, I’ve worked with regulatory frameworks, data processing agreements, privacy assessments, and governance questions that rarely have a neat one-size-fits-all answer.</p><p>What interests me most is the distance between a principle on paper and a decision in the real world. It’s a distance that calls for judgment, collaboration and an appreciation of how technology actually works.</p><p>AI has made that intersection even more interesting. I’m exploring how organizations can approach emerging systems responsibly — with curiosity, sensible governance and an honest understanding of uncertainty.</p><p>Outside work, I’m a curious person who enjoys learning, exploring new places and trying new things. This website makes room for that wider curiosity without losing its focus.</p><div class="inline-credentials"><div><small>PROFESSIONAL CREDENTIALS</small><strong>CIPP/E · CIPM</strong></div><div><small>HOME BASE</small><strong>Pune, India</strong></div></div></div></section>
-<section class="soft-section"><div class="container two-column"><div><span class="kicker">02 / HOW I APPROACH IDEAS</span><h2 class="sub-heading">Less certainty.<br/><em>More inquiry.</em></h2></div><div class="values-list"><div><span>01</span><div><h3>Clarity without oversimplifying</h3><p>Translate complexity into something useful while preserving the nuance.</p></div></div><div><span>02</span><div><h3>Practicality without shortcuts</h3><p>Ask what implementation really means for people, processes and decisions.</p></div></div><div><span>03</span><div><h3>Curiosity without the hype</h3><p>Take emerging technology seriously, but question easy promises and easy fears alike.</p></div></div></div></div></section>
-<section class="container closing-cta"><span class="kicker">03 / MORE THAN A BIOGRAPHY</span><h2>The thinking is <em>the point.</em></h2><p>The best way to understand my perspective is to read what I’m exploring and how I reason through it.</p><a class="button button-dark" href="/insights">Explore the writing <span aria-hidden="true">↗</span></a></section>
-</Base>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <title>{pageTitle}</title>
+    <link rel="stylesheet" href="/styles/journal.css" />
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Nikhil Joglekar, home">Nikhil Joglekar<span style="color:var(--accent)">.</span></a><nav class="nav" aria-label="Primary navigation"><a href="/">Home</a><a href="/writing">Writing</a><a href="/about" aria-current="page">About</a><a href="/now">Now</a></nav></div></header>
+    <main id="main">
+      <section class="page-hero"><div class="wrap"><div class="eyebrow">The person behind the words</div><h1>About me<span style="color:var(--accent)">.</span></h1><div class="lede">A lawyer by profession. Curious about the questions that technology leaves us with.</div></div></section>
+      <div class="wrap about-grid">
+        <aside class="about-aside"><span class="eyebrow">A few details</span>Based in Pune, India.<br />Working in privacy & data protection.<span class="small-rule"></span>Writing here in a personal capacity, about subjects that interest me.</aside>
+        <article class="prose">
+          <p>Hello, I'm Nikhil.</p>
+          <p>I'm a lawyer based in Pune, India, and my work is in privacy and data protection. Much of my professional life involves making sense of how laws interact with technology, organisations and the people whose lives are affected by both.</p>
+          <p>That work has made me curious about questions that go well beyond the text of a regulation. What does meaningful privacy look like in practice? Who should be accountable when an automated system makes a consequential decision? How do we encourage innovation without losing sight of the people it affects?</p>
+          <div class="personal-note"><p>Some questions are worth exploring even when they don't come with neat answers.</p></div>
+          <h2>Why this website exists</h2>
+          <p>I wanted a place of my own to think in writing. Somewhere to explore ideas without reducing every thought to a short post, a headline or a definitive conclusion.</p>
+          <p>You'll mostly find writing about privacy, technology, artificial intelligence, law and the ways these subjects intersect with society. From time to time, you'll find other things too — a book, an observation or a question that has stayed with me.</p>
+          <p>This isn't a professional services website or a place to seek legal advice. It's simply a personal journal, shaped by my interests and experiences.</p>
+          <h2>A work in progress</h2>
+          <p>I'm still learning, reading and changing my mind. I hope this space reflects that. If something here makes you think a little differently, or prompts a better question, then it has done what I hoped it would.</p>
+          <p>Thanks for stopping by.</p>
+          <p class="disclaimer">The views on this website are personal and do not represent those of my employer or any organisation with which I am associated. Nothing published here constitutes legal advice.</p>
+          <a class="link-inline" href="/writing">Browse the writing <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </main>
+    <footer><div class="wrap footer-inner"><div>© {new Date().getFullYear()} Nikhil Joglekar · Personal views, independently expressed.</div><div class="footer-links"><a href="/">Home</a><a href="/writing">Writing</a><a href="/now">Now</a></div></div></footer>
+  </body>
+</html>
