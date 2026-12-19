@@ -1,34 +1,8 @@
 ---
-const pageTitle = 'Nikhil Joglekar | An Independent Journal';
-const description = 'Personal essays and observations on privacy, technology, law, AI, and the questions shaping our digital world.';
+import Base from '../layouts/Base.astro';
 ---
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
-    <meta name="theme-color" content="#f8f7f2" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
-    <title>{pageTitle}</title>
-    <link rel="stylesheet" href="/styles/journal.css" />
-  </head>
-  <body>
-    <a class="sr-only" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="brand" href="/" aria-label="Nikhil Joglekar, home">Nikhil Joglekar<span style="color:var(--accent)">.</span></a>
-        <nav class="nav" aria-label="Primary navigation">
-          <a href="/" aria-current="page">Home</a>
-          <a href="/writing">Writing</a>
-          <a href="/about">About</a>
-          <a href="/now">Now</a>
-        </nav>
-      </div>
-    </header>
-    <main id="main">
+<Base title="An Independent Journal" active="home" description="Personal essays and observations on privacy, technology, law, AI, and the questions shaping our digital world.">
+
       <section class="hero">
         <div class="wrap">
           <div class="eyebrow">An independent journal · Pune, India</div>
@@ -59,7 +33,5 @@ const description = 'Personal essays and observations on privacy, technology, la
           <div class="pullquote">No grand conclusions. Just curiosity, perspective, and the willingness to ask better questions.</div>
         </div>
       </section>
-    </main>
-    <footer><div class="wrap footer-inner"><div>© {new Date().getFullYear()} Nikhil Joglekar · Personal views, independently expressed.</div><div class="footer-links"><a href="/about">About</a><a href="/writing">Writing</a><a href="/now">Now</a></div></div></footer>
-  </body>
-</html>
+    
+</Base>

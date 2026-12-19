@@ -1,24 +1,8 @@
 ---
-const pageTitle = 'About | Nikhil Joglekar';
-const description = 'A little about Nikhil Joglekar, a Pune-based lawyer writing independently about privacy, technology, law and the digital world.';
+import Base from '../layouts/Base.astro';
 ---
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
-    <meta name="theme-color" content="#f8f7f2" />
-    <meta property="og:type" content="profile" />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
-    <title>{pageTitle}</title>
-    <link rel="stylesheet" href="/styles/journal.css" />
-  </head>
-  <body>
-    <a class="sr-only" href="#main">Skip to content</a>
-    <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Nikhil Joglekar, home">Nikhil Joglekar<span style="color:var(--accent)">.</span></a><nav class="nav" aria-label="Primary navigation"><a href="/">Home</a><a href="/writing">Writing</a><a href="/about" aria-current="page">About</a><a href="/now">Now</a></nav></div></header>
-    <main id="main">
+<Base title="About" active="about" description="A little about Nikhil Joglekar, a Pune-based lawyer writing independently about privacy, technology, law and the digital world.">
+
       <section class="page-hero"><div class="wrap"><div class="eyebrow">The person behind the words</div><h1>About me<span style="color:var(--accent)">.</span></h1><div class="lede">A lawyer by profession. Curious about the questions that technology leaves us with.</div></div></section>
       <div class="wrap about-grid">
         <aside class="about-aside"><figure class="about-portrait"><img src="/images/nikhil-portrait.webp" alt="Portrait of Nikhil Joglekar in a dark suit" width="360" height="540" decoding="async" /><figcaption>Nikhil Joglekar</figcaption></figure><span class="eyebrow">A few details</span>Based in Pune, India.<br />Working in privacy & data protection.<span class="small-rule"></span>Writing here in a personal capacity, about subjects that interest me.</aside>
@@ -38,7 +22,5 @@ const description = 'A little about Nikhil Joglekar, a Pune-based lawyer writing
           <a class="link-inline" href="/writing">Browse the writing <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-    </main>
-    <footer><div class="wrap footer-inner"><div>© {new Date().getFullYear()} Nikhil Joglekar · Personal views, independently expressed.</div><div class="footer-links"><a href="/">Home</a><a href="/writing">Writing</a><a href="/now">Now</a></div></div></footer>
-  </body>
-</html>
+    
+</Base>

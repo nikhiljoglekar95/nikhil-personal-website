@@ -1,8 +1,29 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Now" active="now" description="An occasional update on what Nikhil Joglekar is thinking about, learning and exploring.">
-<section class="page-head container"><span class="kicker">A PAGE THAT CHANGES / THE NOW PAGE</span><h1>What has my<br/><em>attention lately.</em></h1><p>A changing note about the questions, ideas and projects on my mind. Less a newsfeed, more a snapshot of where my curiosity is going.</p></section><div class="container page-rule"></div>
-<section class="section container now-layout"><div class="now-side"><span class="kicker">CURRENT EDITION</span><div class="now-stamp">N<span>O</span>W.</div><p>Last updated: November 2026</p><p class="muted-small">Edit this page whenever your interests shift. Keep it honest, short and current.</p></div><div class="now-main"><div class="now-item"><span>01 / THINKING ABOUT</span><h2>Where privacy and AI governance actually meet.</h2><p>I’m particularly interested in how familiar privacy principles translate — or fail to translate — into the governance of new AI systems.</p></div><div class="now-item"><span>02 / LEARNING</span><h2>Responsible AI beyond the policy document.</h2><p>Exploring the organisational decisions, controls and forms of accountability that make governance meaningful in practice.</p></div><div class="now-item"><span>03 / BUILDING</span><h2>This small corner of the internet.</h2><p>Developing an independent home for writing, reflection and clearer thinking about technology and the rules around it.</p></div><div class="now-item"><span>04 / NEXT</span><h2>Writing worth returning to.</h2><p>Turning notes and questions into carefully researched pieces — at a pace that leaves room for depth.</p></div></div></section>
-<section class="container closing-cta"><span class="kicker">FOLLOW THE THREAD</span><h2>Stay <em>curious.</em></h2><p>For the longer version of these ideas, visit the writing archive.</p><a href="/insights" class="button button-dark">Explore writing <span aria-hidden="true">↗</span></a></section>
+<Base title="Now" active="now" description="A changing note on what Nikhil Joglekar is reading, exploring and thinking about.">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">A page that changes · The Now page</div>
+      <h1>What has my<br />attention lately<span style="color:var(--accent)">.</span></h1>
+      <div class="lede">A changing note about the questions, ideas and projects on my mind. Less a newsfeed, more a snapshot of where my curiosity is going.</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap now-journal-grid">
+      <aside class="now-journal-side">
+        <div class="eyebrow">Current edition</div>
+        <div class="now-journal-mark">NOW<span style="color:var(--accent)">.</span></div>
+        <p>December 2026</p>
+        <p>An occasional snapshot, updated when there's something new to share.</p>
+      </aside>
+      <div class="now-journal-items">
+        <article class="now-journal-item"><div class="eyebrow">01 / THINKING ABOUT</div><h2>Where privacy and AI governance actually meet.</h2><p>I'm particularly interested in how familiar privacy principles translate — or fail to translate — into the governance of new AI systems.</p></article>
+        <article class="now-journal-item"><div class="eyebrow">02 / LEARNING</div><h2>Responsible AI beyond the policy document.</h2><p>Exploring the organisational decisions, controls and forms of accountability that make governance meaningful in practice.</p></article>
+        <article class="now-journal-item"><div class="eyebrow">03 / BUILDING</div><h2>This small corner of the internet.</h2><p>Developing an independent home for writing, reflection and clearer thinking about technology and the rules around it.</p></article>
+        <article class="now-journal-item"><div class="eyebrow">04 / NEXT</div><h2>Writing worth returning to.</h2><p>Turning notes and questions into carefully researched pieces — at a pace that leaves room for depth.</p></article>
+        <a class="link-inline" href="/writing">Visit the writing desk <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
 </Base>
