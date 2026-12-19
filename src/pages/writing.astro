@@ -1,0 +1,57 @@
+---
+const pageTitle = 'Writing | Nikhil Joglekar';
+const description = 'Writing and essays on privacy, technology, law and the questions shaping our digital lives. Articles coming soon.';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <title>{pageTitle}</title>
+    <link rel="stylesheet" href="/styles/journal.css" />
+    <style>
+      .writing-intro{padding:110px 0 100px;min-height:60vh}
+      .writing-intro h1{font-family:var(--serif);font-weight:400;font-size:clamp(72px,10vw,128px);line-height:.98;letter-spacing:-.065em;margin:28px 0 28px}
+      .writing-intro .lead{font-family:var(--serif);font-size:clamp(25px,3vw,36px);line-height:1.3;letter-spacing:-.025em;max-width:650px}
+      .writing-intro .message{color:var(--muted);font-size:16px;line-height:1.9;max-width:590px;margin:25px 0 34px}
+      .coming-note{display:inline-block;border-top:1px solid var(--accent);padding-top:14px;color:var(--deep);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+      @media(max-width:760px){.writing-intro{padding:75px 0 85px;min-height:58vh}.writing-intro .message{font-size:15px}}
+    </style>
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="Nikhil Joglekar, home">Nikhil Joglekar<span style="color:var(--accent)">.</span></a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="/">Home</a>
+          <a href="/writing" aria-current="page">Writing</a>
+          <a href="/about">About</a>
+          <a href="/now">Now</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="writing-intro">
+        <div class="wrap">
+          <div class="eyebrow">The writing desk · An independent journal</div>
+          <h1>Words in<br />the making<span style="color:var(--accent)">.</span></h1>
+          <div class="lead">Articles are coming soon.</div>
+          <p class="message">I'm putting together a collection of essays, notes and observations on privacy, technology, law and whatever else catches my curiosity. This space is still taking shape — the first pieces will appear here when they're ready.</p>
+          <div class="coming-note">A little more to come</div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <div>© {new Date().getFullYear()} Nikhil Joglekar · Personal views, independently expressed.</div>
+        <div class="footer-links"><a href="/">Home</a><a href="/about">About</a><a href="/now">Now</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
