@@ -1,16 +1,45 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const articles = (await getCollection('insights', ({data}) => !data.draft)).sort((a,b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
-<Base title="Writing" active="writing" description="Writing and essays on privacy, technology, law and the questions shaping our digital lives. Articles coming soon.">
-
-      <section class="writing-intro">
-        <div class="wrap">
-          <div class="eyebrow">The writing desk · An independent journal</div>
-          <h1>Words in<br />the making<span style="color:var(--accent)">.</span></h1>
-          <div class="lead">Articles are coming soon.</div>
-          <p class="message">I'm putting together a collection of essays, notes and observations on privacy, technology, law and whatever else catches my curiosity. This space is still taking shape — the first pieces will appear here when they're ready.</p>
-          <div class="coming-note">A little more to come</div>
+<Base title="Writing" active="writing" description="Essays and personal observations on privacy, technology, law and the questions shaping our digital lives.">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">The writing desk · A personal journal</div>
+      <h1>Words worth<br />sharing<span style="color:var(--accent)">.</span></h1>
+      <div class="lede">Thoughts, essays and observations on privacy, technology, law — and whatever else catches my curiosity.</div>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="writing-list-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">From the notebook</div>
+          <h2 id="writing-list-heading">Recent writing.</h2>
         </div>
-      </section>
-    
+        <p class="section-note">Independent perspectives, published when they're ready.</p>
+      </div>
+      <div class="essay-list">
+        {articles.map(article => (
+          <article class="essay-item">
+            <div class="essay-meta">{article.data.category} <span aria-hidden="true">·</span> {article.data.readingTime}</div>
+            <h3><a href={`/insights/${article.id}/`}>{article.data.title}<span aria-hidden="true"> ↗</span></a></h3>
+            <p>{article.data.description}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+  <style>
+    .essay-list{border-top:1px solid var(--line)}
+    .essay-item{padding:35px 0 39px;border-bottom:1px solid var(--line)}
+    .essay-meta{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--deep);font-weight:600}
+    .essay-meta span{padding:0 8px;color:var(--muted)}
+    .essay-item h3{font:400 clamp(30px,4vw,48px)/1.15 var(--serif);letter-spacing:-.04em;margin:17px 0 13px;max-width:850px}
+    .essay-item h3 a{text-decoration:none}
+    .essay-item h3 a:hover{color:var(--deep)}
+    .essay-item h3 span{font-size:.7em;color:var(--accent)}
+    .essay-item p{font-size:15px;line-height:1.85;color:var(--muted);max-width:700px;margin:0}
+  </style>
 </Base>
