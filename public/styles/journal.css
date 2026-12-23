@@ -43,3 +43,16 @@
 .journal-article-prose a{text-decoration:underline}
 .journal-article-end{max-width:740px;margin-top:70px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12px}
 @media(max-width:760px){.writing-intro{padding:75px 0 85px;min-height:58vh}.writing-intro .message{font-size:15px}.now-journal-grid{grid-template-columns:1fr;gap:35px}.now-journal-side{border-bottom:1px solid var(--line);padding-bottom:20px}.article-journal-hero h1{font-size:clamp(47px,9vw,68px)}.journal-article-prose{font-size:16px}}
+
+/* Plain-language legal pages */
+.legal-hero h1{font-size:clamp(65px,9vw,112px);line-height:1.02}
+.legal-hero .lede{max-width:810px}
+.legal-updated{font-size:12px;color:var(--muted);margin:26px 0 0;letter-spacing:.02em}
+.legal-section{padding-top:64px}
+.legal-prose{max-width:760px;margin:0 auto;color:#3f4841}
+.legal-prose p{font-size:16px;line-height:1.92;margin:0 0 22px}
+.legal-prose h2{font-family:var(--serif);font-size:clamp(27px,3.7vw,37px);font-weight:400;line-height:1.2;letter-spacing:-.035em;margin:47px 0 17px}
+.legal-prose a{color:var(--deep);text-underline-offset:4px}
+.legal-prose .legal-closing{border-top:1px solid var(--line);padding-top:25px;margin-top:45px;color:var(--muted);font-size:14px}
+.footer-links{flex-wrap:wrap;row-gap:12px}
+@media(max-width:760px){.legal-section{padding-top:45px}.legal-prose p{font-size:15px}}
